@@ -1,4 +1,4 @@
-FROM python:3.11-slim-bookworm
+FROM python:3.11-slim
 
 # 不加这两行，容器里的 print 会被缓存在内存里，日志看不到实时
 ENV PYTHONDONTWRITEBYTECODE=1 \
